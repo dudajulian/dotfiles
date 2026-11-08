@@ -138,6 +138,6 @@ alias t="task"
 alias ta="task add"
 alias tl="task list"
 
-xhost +local:docker
+[[ -n $DISPLAY && -z $TMUX ]] && xhost +local:
 export BUILDX_BAKE_ENTITLEMENTS_FS=0
 
