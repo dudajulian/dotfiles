@@ -8,6 +8,5 @@ ripgrep
 fd-find
 fzf
 tmux
-tree-sitter-cli
 xclip
 x11-xserver-utils   # provides xhost, used in .zshrc
