@@ -1,7 +1,6 @@
-neovim
+zsh
 build-essential
 git
-zsh
 curl
 unzip
 ripgrep
@@ -10,3 +9,4 @@ fzf
 tmux
 xclip
 x11-xserver-utils   # provides xhost, used in .zshrc
+neovim
