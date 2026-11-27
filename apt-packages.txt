@@ -7,6 +7,4 @@ ripgrep
 fd-find
 fzf
 tmux
-xclip
-x11-xserver-utils   # provides xhost, used in .zshrc
 neovim

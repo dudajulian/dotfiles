@@ -138,6 +138,8 @@ alias t="task"
 alias ta="task add"
 alias tl="task list"
 
-[[ -n $DISPLAY && -z $TMUX ]] && xhost +local:
+if [[ -n ${DISPLAY:-} && -z ${TMUX:-} ]] && command -v xhost >/dev/null; then
+  xhost +local:
+fi
 export BUILDX_BAKE_ENTITLEMENTS_FS=0
 
