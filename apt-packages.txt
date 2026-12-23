@@ -1,0 +1,10 @@
+zsh
+build-essential
+git
+curl
+unzip
+ripgrep
+fd-find
+fzf
+tmux
+neovim
